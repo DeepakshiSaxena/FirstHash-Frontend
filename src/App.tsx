@@ -13,8 +13,8 @@ import {
   X,
   ChevronDown,
 } from "lucide-react";
-import notificationIcon from "./assets/images/4226663.png";
-import MyLogo from './assets/images/myLogo.svg';
+// import notificationIcon from "./assets/images/4226663.png";
+// import MyLogo from './assets/images/myLogo.svg';
 
 // Import your actual Dashboard component
 import Dashboard from "./features/dashboard/Dashboard";
@@ -45,9 +45,9 @@ export default function App() {
         <div className="px-6 py-8 border-b border-gray-100">
           <div className="flex items-center space-x-3">
             <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
-            <span className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+            {/* <span className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
   <img src={MyLogo} alt="My Logo" className="w-6 h-6" />
-</span>
+</span> */}
 
             </div>
             <span className="text-2xl font-bold text-gray-900">FirstHash</span>
@@ -138,7 +138,7 @@ export default function App() {
           <div className="flex items-center space-x-4">
             <button className="text-gray-600 hover:text-gray-900">Notifications</button>
             <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center overflow-hidden">
-              <img src={notificationIcon} alt="Notifications" className="w-6 h-6 object-contain" />
+              
             </div>
           </div>
         </header>
