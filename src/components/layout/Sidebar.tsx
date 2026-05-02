@@ -48,7 +48,7 @@ export default function Sidebar({
     { id: "payoutService", label: "Payout Service", icon: <Wallet className="w-5 h-5" /> },
     { id: "swap", label: "Swap", icon: <Repeat className="w-5 h-5" />, badge: "New" },
     { id: "referrals", label: "Referrals", icon: <Users className="w-5 h-5" /> },
-    { id: "settings", label: "Account Settings", icon: <Settings className="w-5 h-5" /> },
+    { id: "accountSettings", label: "Account Settings", icon: <Settings className="w-5 h-5" /> },
     { id: "security", label: "Profile & Security", icon: <Shield className="w-5 h-5" /> },
   ];
 

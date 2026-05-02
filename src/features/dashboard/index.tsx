@@ -2,9 +2,19 @@ import React, { useState } from "react";
 import Sidebar from "../../components/layout/Sidebar";
 import Dashboard from "../../features/dashboard/Dashboard";
 
-const DashboardLayout = ({ children }: { children: React.ReactNode }) => {
+const DashboardLayout = () => {
   const [currentPage, setCurrentPage] = useState("Dashboard");
   const [sidebarOpen, setSidebarOpen] = useState(true);
+
+  const renderPage = () => {
+    switch (currentPage) {
+      case "Dashboard":
+        return <Dashboard />;
+
+      default:
+        return <Dashboard />;
+    }
+  };
 
   return (
     <div className="flex h-screen bg-gray-50">
@@ -13,17 +23,12 @@ const DashboardLayout = ({ children }: { children: React.ReactNode }) => {
         setCurrentPage={setCurrentPage}
         sidebarOpen={sidebarOpen}
       />
+
       <div className="flex-1 overflow-y-auto">
-        <div className="p-8">{children}</div>
+        <div className="p-8">{renderPage()}</div>
       </div>
     </div>
   );
 };
 
-export default function DashboardPage() {
-  return (
-    <DashboardLayout>
-      <Dashboard />
-    </DashboardLayout>
-  );
-}
+export default DashboardLayout;

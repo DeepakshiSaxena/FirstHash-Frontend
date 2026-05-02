@@ -408,18 +408,37 @@ const [selectedLanguage, setSelectedLanguage] = useState("English");
               </div>
             </div>
             <div className="mt-8 flex gap-3">
-              <button onClick={() => setShow2FAModal(true)} className="flex-1 bg-white/20 backdrop-blur py-4 rounded-2xl font-medium hover:bg-white/30 transition">Send</button>
-              <button onClick={() => setReceiveStep("currency")} className="flex-1 bg-white/20 backdrop-blur py-4 rounded-2xl font-medium hover:bg-white/30 transition">Receive</button>
-              <button className="flex-1 bg-white text-purple-600 py-4 rounded-2xl font-medium hover:bg-gray-100 flex items-center justify-center gap-2 transition">
-                Swap <span className="bg-red-500 text-white text-xs px-2 py-1 rounded-full">New</span>
-              </button>
-            </div>
-            <button className="w-full mt-6 bg-white/20 backdrop-blur py-5 rounded-2xl font-medium hover:bg-white/30 flex items-center justify-center gap-3 transition">
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 2L2 12h3v8h14v-8h3L12 2z"/>
-              </svg>
-              Link Wallet To Telegram
-            </button>
+  <button
+    onClick={() => setShow2FAModal(true)}
+    className="flex-1 bg-white/20 backdrop-blur py-4 rounded-2xl font-medium hover:bg-white/30 transition"
+  >
+    Send
+  </button>
+
+  <button
+    onClick={() => setReceiveStep("currency")}
+    className="flex-1 bg-white/20 backdrop-blur py-4 rounded-2xl font-medium hover:bg-white/30 transition"
+  >
+    Receive
+  </button>
+
+  {/* Swap button wrapper to place badge outside */}
+  <div className="relative flex-1">
+    <span className="absolute -top-2 -right-2 bg-red-500 text-white text-xs px-2 py-1 rounded-full shadow">
+      New
+    </span>
+    <button className="w-full bg-white text-purple-600 py-4 rounded-2xl font-medium hover:bg-gray-100 flex items-center justify-center gap-2 transition">
+      Swap
+    </button>
+  </div>
+</div>
+
+<button className="w-full mt-6 bg-white/20 backdrop-blur py-5 rounded-2xl font-medium hover:bg-white/30 flex items-center justify-center gap-3 transition">
+  <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12 2L2 12h3v8h14v-8h3L12 2z" />
+  </svg>
+  Link Wallet To Telegram
+</button>
           </div>
 
           {/* Assets Balance */}
