@@ -98,9 +98,7 @@ const [selectedLanguage, setSelectedLanguage] = useState("English");
     setCurrencySearch("");
     setTypeSearch("");
   };
-  
-  
-
+    
   return (
     <div className="p-6 max-w-7xl mx-auto">
       {/* TOP ROW */}
@@ -201,15 +199,11 @@ const [selectedLanguage, setSelectedLanguage] = useState("English");
               >
                 Dark
               </button>
-
             </div>
           )}
         </div>
-
       </div>
     </div>
-
-
 
           {/* Summary & Revenue Chart */}
           <div className="bg-white rounded-3xl shadow-sm border border-gray-200">
@@ -315,7 +309,6 @@ const [selectedLanguage, setSelectedLanguage] = useState("English");
     </div>
   </div>
 </div>
-
 
           {/* Statistics Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -732,7 +725,6 @@ const [selectedLanguage, setSelectedLanguage] = useState("English");
     </div>
   </div>
 )}
-
 
       {/* 2FA & Receive Modals */}
       {show2FAModal && (
